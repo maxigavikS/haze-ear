@@ -83,7 +83,7 @@ export function Settings() {
           <div className="set-row col"><span>{devs.length ? `Подключено: ${devs.join(', ')}` : 'Подключи клавиатуру по USB (на телефоне — через OTG-переходник) и нажми кнопку'}</span>
             <div className="row-btns"><button className="pill" onClick={async () => { const d = await startMidi(); setDevs(d); setMsg(d.length ? `Нашёл: ${d.join(', ')}` : 'Клавиатур не найдено') }}>Найти MIDI-клавиатуру</button></div>
           </div>
-        ) : <p className="mute">Этот браузер не поддерживает Web MIDI. Открой приложение в Chrome.</p>}
+        ) : <p className="mute">Этот браузер не поддерживает Web MIDI. Открой приложение в Brave, Chrome или Edge.</p>}
       </div>
 
       <div className="card set">
